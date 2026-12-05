@@ -1,0 +1,8 @@
+Sun51.lean:865:37: warning: Variable name `hm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Sun51.sun_conj_5_1_ii' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sun51.sun_conj_5_1_iii' depends on axioms: [propext, Classical.choice, Quot.sound]
