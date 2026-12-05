@@ -1,0 +1,24 @@
+p=7 (7 mod 8) m=3 rowsums=(-2, 0) D==minor(A+)*k-: True  k-/m square: True  m | D: True  D=0: False
+p=11 (3 mod 8) m=5 rowsums=(0, 0) D==k+*k-: True  k+ square: True (sqrt=5)  k-/m square: True (sqrt=1)
+p=19 (3 mod 8) m=9 rowsums=(0, 0) D==k+*k-: True  k+ square: True (sqrt=19)  k-/m square: True (sqrt=53)
+p=23 (7 mod 8) m=11 rowsums=(-2, 0) D==minor(A+)*k-: True  k-/m square: True  m | D: True  D=0: False
+p=31 (7 mod 8) m=15 rowsums=(-2, 0) D==minor(A+)*k-: True  k-/m square: True  m | D: True  D=0: True
+p=43 (3 mod 8) m=21 rowsums=(0, 0) D==k+*k-: True  k+ square: True (sqrt=43086)  k-/m square: True (sqrt=126556)
+p=47 (7 mod 8) m=23 rowsums=(-2, 0) D==minor(A+)*k-: True  k-/m square: True  m | D: True  D=0: False
+p=59 (3 mod 8) m=29 rowsums=(0, 0) D==k+*k-: True  k+ square: True (sqrt=3193210763)  k-/m square: True (sqrt=3817039)
+p=67 (3 mod 8) m=33 rowsums=(0, 0) D==k+*k-: True  k+ square: True (sqrt=866111069)  k-/m square: True (sqrt=16206452659)
+p=71 (7 mod 8) m=35 rowsums=(-2, 0) D==minor(A+)*k-: True  k-/m square: True  m | D: True  D=0: False
+p=79 (7 mod 8) m=39 rowsums=(-2, 0) D==minor(A+)*k-: True  k-/m square: True  m | D: True  D=0: False
+p=83 (3 mod 8) m=41 rowsums=(0, 0) D==k+*k-: True  k+ square: True (sqrt=20834046643511)  k-/m square: True (sqrt=160984841523431)
+p=103 (7 mod 8) m=51 rowsums=(-2, 0) D==minor(A+)*k-: True  k-/m square: True  m | D: True  D=0: False
+p=107 (3 mod 8) m=53 rowsums=(0, 0) D==k+*k-: True  k+ square: True (sqrt=2361512388793121277827)  k-/m square: True (sqrt=11425491381982839273127)
+p=127 (7 mod 8) m=63 rowsums=(-2, 0) D==minor(A+)*k-: True  k-/m square: True  m | D: True  D=0: False
+p=131 (3 mod 8) m=65 rowsums=(0, 0) D==k+*k-: True  k+ square: True (sqrt=512967520725385351030855)  k-/m square: True (sqrt=1518766728659514462831977)
+p=139 (3 mod 8) m=69 rowsums=(0, 0) D==k+*k-: True  k+ square: True (sqrt=40120960003456055950076879)  k-/m square: True (sqrt=266883008669030492284135014187)
+p=151 (7 mod 8) m=75 rowsums=(-2, 0) D==minor(A+)*k-: True  k-/m square: True  m | D: True  D=0: False
+p=163 (3 mod 8) m=81 rowsums=(0, 0) D==k+*k-: True  k+ square: True (sqrt=1073333727894506078992418005916895131)  k-/m square: True (sqrt=123802942760360710799154630306072661)
+p=167 (7 mod 8) m=83 rowsums=(-2, 0) D==minor(A+)*k-: True  k-/m square: True  m | D: True  D=0: False
+p=179 (3 mod 8) m=89 rowsums=(0, 0) D==k+*k-: True  k+ square: True (sqrt=10630172158553715303197529726383116261)  k-/m square: True (sqrt=1410604560334087475394621838740865065677)
+p=191 (7 mod 8) m=95 rowsums=(-2, 0) D==minor(A+)*k-: True  k-/m square: True  m | D: True  D=0: False
+p=199 (7 mod 8) m=99 rowsums=(-2, 0) D==minor(A+)*k-: True  k-/m square: True  m | D: True  D=0: False
+ALL OK

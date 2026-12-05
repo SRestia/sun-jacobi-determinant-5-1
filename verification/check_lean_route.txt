@@ -1,0 +1,3 @@
+random tests OK
+Sun determinant interface OK for p<120
+intertwiner identity OK

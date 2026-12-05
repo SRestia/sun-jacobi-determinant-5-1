@@ -1,0 +1,265 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage[margin=1in]{geometry}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newenvironment{proof}{\par\noindent\textit{Proof.}\ }%
+  {\unskip\nobreak\hfill\(\square\)\par}
+\newcommand{\Fp}{\mathbb F_p}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Dn}{\{3,2\}_n}
+
+\title{Divisibility and squares in a truncated Jacobi-symbol determinant}
+\raggedbottom
+\author{Shuo Zhang\\[2pt]
+  \small Independent researcher\\
+  \small ORCID: \href{https://orcid.org/0009-0001-3612-7703}{0009-0001-3612-7703}}
+\date{6 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We prove parts (ii) and (iii) of Sun's Conjecture~5.1. For odd
+\(n\equiv3\pmod4\), the determinant \(\{3,2\}_n\) is divisible by
+\(\varphi(n)/2\); for \(n\equiv3\pmod8\), the quotient is an integer
+square. The composite case follows from kernel constructions of Li and
+Yan. For a prime modulus, we factor the determinant into two principal
+minors on the group of nonzero squares. A single inversion identity
+turns one factor into a symmetric circulant cofactor and, when
+\(n\equiv3\pmod8\), the other into a skew-symmetric determinant.
+\end{abstract}
+
+\section{Statement and the composite case}
+
+For odd \(n>1\) and integers \(c,d\), Sun \cite{Sun} defines
+\[
+ \{c,d\}_n=\det\left[\left(\frac{j^2+cjk+dk^2}{n}\right)
+                   \right]_{2\le j,k\le n-2},
+\]
+where the entries are Jacobi symbols and the empty determinant is \(1\).
+We use the factorization \(j^2+3jk+2k^2=(j+k)(j+2k)\).
+
+\begin{theorem}\label{thm:main}
+If \(n\equiv3\pmod4\), then \(\varphi(n)/2\mid\Dn\). If
+\(n\equiv3\pmod8\), then \(\Dn=(\varphi(n)/2)x^2\) for some \(x\in\Z\).
+In fact, \(\Dn=0\) for every composite \(n\equiv3\pmod4\).
+\end{theorem}
+
+The two assertions about \(\varphi(n)/2\) are Conjecture~5.1(ii),(iii)
+of \cite{Sun}. Part~(i), which asserts vanishing for \(n\equiv1\pmod4\)
+not representable as a sum of two squares, was proved by Guo Li and
+Xiaojun Yan \cite[Theorem~1.1(a)]{LY}. The composite assertion above
+is a consequence of their lemmas: the repeated-row argument is
+Lemma~2.4(i), and the tensor-product lift is the argument of
+Lemma~2.4(ii). The local kernel vector used in the lift is given in
+their Proposition~3.3 for primes \(\ell\ge5\), and in the remark
+following that proposition for \(\ell=3\). We give the details to show
+why the vector survives this particular truncation.
+
+Write \(M_q\) for the matrix on all residues modulo \(q\) with
+\((j,k)\)-entry \(\bigl(\frac{(j+k)(j+2k)}q\bigr)\). Deleting the
+indices \(0,1,-1\) from \(M_n\) gives the matrix for \(\Dn\). If
+\(n\) is not squarefree, put \(r=\prod_{\ell\mid n,\ \ell\ {\rm prime}}\ell\).
+The Jacobi symbol depends on its numerator only modulo \(r\), by its
+definition as a product of powers of Legendre symbols. Since
+\(n\ge3r\) and \(r\ge3\), both \(2\) and \(2+r\) survive deletion.
+Their rows agree.
+
+Now suppose \(n\equiv3\pmod4\) is squarefree and composite. Choose a
+prime \(\ell\mid n\) with \(\ell\equiv3\pmod4\), and put \(q=n/\ell>1\).
+In Chinese remainder coordinates, multiplicativity in the denominator
+gives \(M_n=M_\ell\otimes M_q\). Let \(\chi\) be the Legendre symbol
+modulo \(\ell\), extended by \(\chi(0)=0\), and set \(u_k=\chi(k)\).
+For \(j\ne0\), substitution \(k=jt\) gives
+\[
+ (M_\ell u)_j=\chi(j)\sum_{t\in\mathbb F_\ell}
+                        \chi\bigl(t(t+1)(2t+1)\bigr)=0:
+\]
+the involution \(t\mapsto-1-t\) negates the argument, and
+\(\chi(-1)=-1\). For \(j=0\) the sum is
+\(\chi(2)\sum_k\chi(k)=0\). Thus \(u\otimes e_0\), where \(e_0\) is
+the coordinate vector at \(0\bmod q\), lies in the kernel of \(M_n\).
+It is nonzero and supported on residues equal to zero modulo \(q\)
+but nonzero modulo \(\ell\). None is \(0,1,-1\bmod n\), so restriction
+gives a nonzero kernel vector of the truncated matrix. This proves
+the composite assertion.
+
+\section{Two factors at a prime}
+
+At \(n=3\) the determinant is empty and \(\varphi(3)/2=1\), so both
+claims hold with \(x=1\). Henceforth let \(p\ge7\) be a prime with
+\(p\equiv3\pmod4\), let \(\chi\) be its Legendre symbol, and put
+\(m=(p-1)/2\). The subgroup \(H\) of nonzero squares in \(\Fp\) is
+cyclic of odd order \(m\); since \(-1\notin H\), we have
+\(\Fp^\times=H\sqcup(-H)\). Define
+\[
+ f(t)=\chi((t+1)(t+2)),\qquad f_\pm(h)=f(h)\pm f(-h)\quad(h\in H).
+\]
+For \(k\ne0\) the matrix entry is \(f(j/k)\). Order the indices in
+\(\Fp^\times\) as \(H,-H\), with corresponding elements \(a,-a\) in
+the same relative position. The resulting matrix has block form
+\(\left[\begin{smallmatrix}P&Q\\Q&P\end{smallmatrix}\right]\),
+where \(P[a,b]=f(a/b)\) and \(Q[a,b]=f(-a/b)\). Simultaneous
+reordering of rows and columns does not change a determinant.
+
+For a matrix on \(H\), a hat denotes deletion of the row and column
+at \(1\). Removing \(1,-1\) thus replaces \(P,Q\) by
+\(\widehat P,\widehat Q\). Adding the second block row to the first,
+then subtracting the first block column from the second, gives
+\begin{equation}\label{eq:block}
+ \{3,2\}_p=\det\widehat A_+\,\det\widehat A_-,
+ \qquad A_\pm=P\pm Q=[f_\pm(a/b)]_{a,b\in H}.
+\end{equation}
+
+The symmetry of these factors comes from
+\[
+ f(2/t)=\chi\bigl(2(t+2)(t+1)/t^2\bigr)=\varepsilon f(t)
+ \quad(t\ne0),\qquad \varepsilon=\chi(2).
+\]
+Of \(2,-2\), the square is \(2\varepsilon\). Squaring is a bijection
+on \(H\), so choose \(s\in H\) with \(s^2=2\varepsilon\), and set
+\(g_\pm(u)=f_\pm(su)\). For \(h\in H\),
+\(f(\pm s^2/h)=\varepsilon f(\pm\varepsilon h)\). When
+\(\varepsilon=1\) this fixes both terms of \(f_\pm(h)\); when
+\(\varepsilon=-1\) it interchanges them and negates each. Taking
+\(h=su\) gives
+\begin{equation}\label{eq:inv}
+ g_-(u^{-1})=g_-(u),\qquad
+ g_+(u^{-1})=-g_+(u)\quad\text{if }\varepsilon=-1 .
+\end{equation}
+Moreover,
+\[
+ \sum_{h\in H} f_-(h)=\sum_{t\in\Fp^\times}\chi(t)f(t)
+   =\sum_{t\in\Fp}\chi\bigl(t(t+1)(t+2)\bigr)=0
+\]
+by \(t\mapsto-2-t\). Translation preserves this sum. If
+\(\varepsilon=-1\), inversion in \eqref{eq:inv} also gives
+\(\sum g_+=\sum f_+=0\).
+
+\section{Cofactors on an odd cyclic group}
+
+For \(c:H\to\Z\) write \(C_c=[c(a/b)]_{a,b\in H}\).
+We first justify replacing \(f_\pm\) by their translates, since a
+translation of the kernel need not fix the deleted index.
+
+\begin{lemma}\label{lem:shift}
+If \(\sum c=0\), then
+\[
+ \det\widehat C_c=\frac1m\prod_{\psi\ne1}\lambda_\psi(c),
+ \qquad \lambda_\psi(c)=\sum_{u\in H}c(u)\overline{\psi(u)},
+\]
+where \(\psi\) runs through the complex characters of \(H\).
+In particular, \(\det\widehat C_c\) is unchanged on replacing
+\(c(u)\) by \(c(su)\) for any \(s\in H\).
+\end{lemma}
+\begin{proof}
+Substitution \(u=a/b\) shows that the vector \((\psi(b))_{b\in H}\)
+has eigenvalue \(\lambda_\psi(c)\); the character vectors form a basis
+by orthogonality. Comparing the linear coefficients of
+\(\det(XI-C_c)\) and \(\prod_\psi(X-\lambda_\psi(c))\), and using
+\(\lambda_1(c)=0\), gives the sum of the order-\((m-1)\) principal
+minors as \(\prod_{\psi\ne1}\lambda_\psi(c)\). Those minors are equal
+by simultaneous multiplication of row and column indices by elements
+of \(H\). Translation of \(c\) multiplies \(\lambda_\psi\) by
+\(\psi(s)\); these multipliers have product \(1\) because the
+nontrivial characters pair with their distinct inverses for odd \(m\).
+\end{proof}
+
+For odd-order undirected circulant graphs, the spanning-tree formulas
+of Mednykh and Mednykh \cite{MM} exhibit the vertex count times a
+square. The corresponding cofactor is that of a graph Laplacian.
+Here the coefficients may have either sign; we prove the needed
+integer statement directly.
+
+\begin{lemma}\label{lem:square}
+If \(g:H\to\Z\) satisfies \(g(u^{-1})=g(u)\) and \(\sum g=0\), then
+\(\det\widehat C_g=m y^2\) for some \(y\in\Z\).
+\end{lemma}
+\begin{proof}
+Choose a generator \(\gamma\) of \(H\), put \(d=(m-1)/2\), and write
+\(g_k=g(\gamma^k)\). With \(\zeta=e^{2\pi i/m}\), the eigenvalues in
+Lemma~\ref{lem:shift} are \(\mu_j=\sum_{k\bmod m}g_k\zeta^{-jk}\).
+Since \(g_{-k}=g_k\) and \(g_0=-2\sum_{k=1}^d g_k\),
+\[
+ \mu_j=\sum_{k=1}^d g_k(\zeta^{jk}+\zeta^{-jk}-2)=\mu_{-j}.
+\]
+The pairing \(j,-j\) yields a square in the eigenvalue product. To
+extract the additional factor \(m\) in its square root, put
+\(z=\zeta^{(m+1)/2}\), so \(z^2=\zeta\) and \(z^m=1\). The identity
+\[
+ z^{jk}-z^{-jk}=(z^j-z^{-j})W_k(j),\qquad
+ W_k(j)=\sum_{i=0}^{k-1} z^{j(k-1-2i)}
+\]
+follows by telescoping. Squaring and summing with weights \(g_k\)
+therefore gives
+\[
+ \mu_j=(\zeta^j+\zeta^{-j}-2)Q_j,\qquad
+ Q_j=\sum_{k=1}^d g_k W_k(j)^2\in\Z[\zeta].
+\]
+Reversing the sum in \(W_k\) gives \(Q_{-j}=Q_j\). Each automorphism
+\(\zeta\mapsto\zeta^a\) of \(\mathbb Q(\zeta)\), with
+\(a\in(\Z/m\Z)^\times\), takes \(Q_j\) to \(Q_{aj}\).
+The indices \(1,\ldots,d\) represent \emph{all} nonzero residues
+modulo \(m\) up to sign, not just the units. Multiplication by \(a\)
+permutes these pairs, so \(y=\prod_{j=1}^d Q_j\) is fixed by the
+whole Galois group. It is a rational algebraic integer, hence an
+integer.
+
+Finally,
+\[
+ \prod_{j=1}^d(2-\zeta^j-\zeta^{-j})
+ =\prod_{j=1}^{m-1}(1-\zeta^j)=m,
+\]
+by evaluating \((X^m-1)/(X-1)\) at \(X=1\). Thus
+\(\prod_{j=1}^d\mu_j=(-1)^d m y\). Lemma~\ref{lem:shift} gives
+\(\det\widehat C_g=m^{-1}(\prod_{j=1}^d\mu_j)^2=m y^2\).
+\end{proof}
+
+\section{Conclusion}
+
+For every prime under consideration, \(f_-\) has sum zero and its
+translate \(g_-\) is inversion-symmetric by \eqref{eq:inv}. Hence
+Lemmas~\ref{lem:shift} and~\ref{lem:square} give
+\[
+ \det\widehat A_-=\det\widehat C_{g_-}=m y^2.
+\]
+Equation~\eqref{eq:block} now proves divisibility by \(m=\varphi(p)/2\)
+in both residue classes \(p\equiv3,7\pmod8\), with no condition on the
+other integer factor.
+
+If \(p\equiv3\pmod8\), the supplementary law for \(2\) gives
+\(\varepsilon=-1\). Now \(f_+\) also has sum zero, and
+Lemma~\ref{lem:shift} gives \(\det\widehat A_+=\det\widehat C_{g_+}\).
+By \eqref{eq:inv}, interchanging \(a,b\) negates \(g_+(a/b)\), so
+\(\widehat C_{g_+}\) is an even-order skew-symmetric integer matrix.
+Its determinant is the square of its Pfaffian \(w\), an integer
+since the Pfaffian is a signed sum of products of entries. Consequently
+\(\{3,2\}_p=m(wy)^2\). Together with \(x=0\) for composite
+\(n\equiv3\pmod8\) and \(x=1\) for \(n=3\), this completes the proof
+of Theorem~\ref{thm:main}.
+
+\paragraph{Formalization and AI statement.}
+The final Lean~4 theorems are
+\texttt{Sun51.sun\_conj\_5\_1\_ii} and
+\texttt{Sun51.sun\_conj\_5\_1\_iii}.
+Claude developed the proof and the Lean formalization. GPT suggested the initial block decomposition and the strategy of extracting square factors, reviewed
+the proof and prepared the English exposition. Both formal theorems take only the indicated residue-class hypothesis on the natural number $n$.
+
+\begin{thebibliography}{9}
+\bibitem{Sun}
+Zhi-Wei Sun, \emph{Problems and results on determinants involving Legendre symbols}, \href{https://arxiv.org/abs/2405.03626v8}{arXiv:2405.03626v8},
+Conjecture~5.1.
+\bibitem{LY}
+Guo Li and Xiaojun Yan, \emph{On Sun's Conjectures for Truncated Jacobi-Symbol Determinants via Supersingular Elliptic Curves},
+\href{https://arxiv.org/abs/2608.08509v2}{arXiv:2608.08509v2}.
+\bibitem{MM}
+Alexander Mednykh and Ilya Mednykh, \emph{The number of spanning trees in circulant graphs, its arithmetic properties and asymptotic},
+\href{https://arxiv.org/abs/1711.00175}{arXiv:1711.00175}.
+\end{thebibliography}
+\end{document}

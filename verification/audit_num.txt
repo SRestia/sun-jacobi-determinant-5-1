@@ -1,0 +1,9 @@
+small values: {3: 1, 7: 3, 11: 125, 15: 0, 19: 9126441, 23: -187590821}
+N=301
+(ii) failures among n%4==3: []
+(iii) failures among n%8==3: []
+n%4==3 composite with nonzero det: []
+n%8==3 prime with det==0: [251]
+control n%4==1: phi/2 does NOT divide det at n = [5, 13, 29, 37, 53, 61, 89, 101, 137, 149, 173, 181, 193, 197, 229, 233, 269, 281, 293]
+control n%8==7: det is NOT phi/2*square at n = [23, 47, 71, 79, 103, 127, 151, 167, 191, 199, 223, 239, 263, 271]
+count n%4==3 checked: 75  n%8==3: 38
