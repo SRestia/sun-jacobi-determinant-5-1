@@ -1,6 +1,8 @@
 # Sun’s Conjecture 5.1(ii) and (iii) on truncated Jacobi-symbol determinants
 
-[English paper (PDF)](paper/sun-5-1.pdf) · [LaTeX](paper/sun-5-1.tex) · [中文说明](README.zh.md) · [中文证明](docs/proof.zh.md) · [Lean 4 proof](Sun51.lean) · [Reproduction instructions](BUILD.md)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24887312.svg)](https://doi.org/10.5281/zenodo.24887312)
+
+[English paper (PDF)](paper/sun-5-1.pdf) · [LaTeX](paper/sun-5-1.tex) · Preprint: [doi:10.5281/zenodo.24887312](https://doi.org/10.5281/zenodo.24887312) · [中文说明](README.zh.md) · [中文证明](docs/proof.zh.md) · [Lean 4 proof](Sun51.lean) · [Reproduction instructions](BUILD.md)
 
 For an odd integer $n>1$, let $D_n$ be the determinant of the matrix with entries given by the Jacobi symbols $\left(\frac{(j+k)(j+2k)}{n}\right)$ for $2\le j,k\le n-2$. The empty determinant at $n=3$ equals one. This working paper proves both of the following claims from Zhi-Wei Sun’s Conjecture 5.1. [Original paper, v8](https://arxiv.org/abs/2405.03626v8)
 
